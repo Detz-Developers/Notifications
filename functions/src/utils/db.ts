@@ -1,7 +1,7 @@
 import * as admin from "firebase-admin";
 
 if (!admin.apps.length) {
-  admin.initializeApp(); // dbURL ganna one nane, auto set wenawa
+  admin.initializeApp(); 
 }
 
 export const db = admin.database();
